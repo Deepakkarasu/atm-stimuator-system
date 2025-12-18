@@ -1,0 +1,187 @@
+================================================================================
+                    🚀 RUN YOUR ATM IN CHROME NOW
+================================================================================
+
+STEP 1: Open Command Prompt/PowerShell
+========================================
+Press Windows Key + R
+Type: cmd
+Press Enter
+
+
+STEP 2: Navigate to Project Folder
+===================================
+Copy and paste this command:
+
+cd c:\Users\DELL\OneDrive\Desktop\atm
+
+Press Enter
+
+
+STEP 3: Install Dependencies (First Time Only)
+===============================================
+Copy and paste this command:
+
+pip install -r requirements.txt
+
+Press Enter
+Wait for installation to complete
+
+
+STEP 4: Start the Web Server
+=============================
+Copy and paste this command:
+
+python run_web.py
+
+Press Enter
+
+You should see:
+✅ Starting Flask server...
+📱 Open Chrome and go to: http://localhost:5000
+🔐 Sample Account: Card 4532015112830366, PIN 1234
+
+
+STEP 5: Open Chrome
+===================
+1. Open Google Chrome browser
+2. In the address bar, type:
+
+http://localhost:5000
+
+3. Press Enter
+
+
+STEP 6: Login
+=============
+Card Number: 4532015112830366
+PIN: 1234
+
+Click "Login"
+
+
+STEP 7: Use the ATM
+===================
+✅ Check Balance
+✅ Withdraw Cash
+✅ Deposit Cash
+✅ Change PIN
+✅ View Mini Statement
+✅ Logout
+
+
+================================================================================
+SAMPLE ACCOUNTS
+================================================================================
+
+Account 1:
+  Card: 4532015112830366
+  PIN: 1234
+  Balance: Rs. 50,000
+
+Account 2:
+  Card: 5425233010103442
+  PIN: 5678
+  Balance: Rs. 75,000
+
+Account 3:
+  Card: 6011111111111117
+  PIN: 9012
+  Balance: Rs. 100,000
+
+Account 4:
+  Card: 3782822463100005
+  PIN: 3456
+  Balance: Rs. 60,000
+
+Account 5:
+  Card: 4024007134432500
+  PIN: 7890
+  Balance: Rs. 85,000
+
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Flask not found"
+Solution: Run this command:
+  pip install Flask==2.3.3 Werkzeug==2.3.7
+
+Problem: "Port 5000 already in use"
+Solution: 
+  1. Close any other applications using port 5000
+  2. Or edit run_web.py and change port 5000 to 5001
+
+Problem: "Module not found"
+Solution: Make sure you're in the correct folder:
+  cd c:\Users\DELL\OneDrive\Desktop\atm
+
+Problem: Chrome won't connect
+Solution:
+  1. Make sure Flask server is running (you should see the message)
+  2. Try http://127.0.0.1:5000 instead of localhost:5000
+  3. Check that port 5000 is not blocked by firewall
+
+Problem: Database error
+Solution: Delete the database file and restart:
+  1. Stop the server (Ctrl+C)
+  2. Delete: data/atm_database.db
+  3. Run: python run_web.py
+
+
+================================================================================
+QUICK COMMANDS
+================================================================================
+
+Install dependencies:
+  pip install -r requirements.txt
+
+Start web server:
+  python run_web.py
+
+Stop server:
+  Press Ctrl+C in the terminal
+
+Open in Chrome:
+  http://localhost:5000
+
+
+================================================================================
+WHAT TO EXPECT
+================================================================================
+
+✅ Beautiful home page with demo accounts
+✅ Login page with card and PIN fields
+✅ Dashboard with balance display
+✅ Menu buttons for all operations
+✅ Real-time balance updates
+✅ Transaction receipts
+✅ Mini statement with history
+✅ Professional styling and design
+
+
+================================================================================
+SUPPORT
+================================================================================
+
+If you have issues:
+1. Check that Flask is running
+2. Check that port 5000 is accessible
+3. Try refreshing the browser (Ctrl+R)
+4. Check browser console (F12)
+5. Review error messages in terminal
+
+
+================================================================================
+YOU'RE ALL SET! 🎉
+================================================================================
+
+Just follow the steps above and your ATM will be running in Chrome!
+
+Questions? Check:
+- README.md - Quick overview
+- WEB_VERSION.md - Web version details
+- USER_MANUAL.md - Complete user guide
+
+================================================================================
